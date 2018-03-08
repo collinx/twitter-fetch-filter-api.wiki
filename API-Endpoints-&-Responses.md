@@ -236,4 +236,28 @@ _ResultObject_
 
 
 ## API 3: Get Filtered Data in CSV Format
- 
+
+This API returns the filtered data in CSV format.
+
+`GET` Request URL - `http://127.0.0.1:3000/twitter/csv?[parameters]`
+
+`POST` Request URL - `http://127.0.0.1:3000/twitter/csv`
+
+### API Request
+
+Types of Parameters
+1. **Filters**
+2. **Sort**
+
+**Note:** Above Parameters are same which are defined in API 2, refer to them.
+
+<b>Sample GET Request:</b>
+```
+http://127.0.0.1:3000/twitter/csv?keyword=10-trump&retw=01-100
+http://127.0.0.1:3000/twitter/csv?keyword=10-modi&fav=01-100&sort=0-date&page=2
+http://127.0.0.1:3000/twitter/csv?uretw=01-50000&fav=10-100&sort=0-date
+```
+
+### API Response
+
+API returns data in CSV format.
